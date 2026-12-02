@@ -18,7 +18,7 @@ def linha(**campos):
     return dados
 
 
-class AnaliseV3(unittest.TestCase):
+class AnaliseV4(unittest.TestCase):
     def test_denominadores_mediana_e_estratos(self):
         dados = [linha(L02='1'), linha(L02='5', Q01='D) Não sei.'), linha(L02='N/A'),
                  linha(C01='Não. Encerrar o formulário.', L02='5'), linha(M01='Individual', L02='2')]
@@ -66,6 +66,11 @@ class AnaliseV3(unittest.TestCase):
             with path.open('w', encoding='utf-8', newline='') as f:
                 csv.writer(f).writerow(list(OBRIGATORIOS) + ['P01 — Perfil antigo'])
             with self.assertRaisesRegex(ValueError, 'outra versão'):
+                ler_csv(path)
+            with path.open('w', encoding='utf-8', newline='') as f:
+                headers = [id if id != 'L03' else 'L03 — A tabela de símbolos ajudou a entender onde as variáveis foram declaradas.' for id in ids]
+                csv.writer(f).writerow(headers)
+            with self.assertRaisesRegex(ValueError, 'outra versão.*v3'):
                 ler_csv(path)
 
 

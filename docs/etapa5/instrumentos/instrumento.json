@@ -1,5 +1,6 @@
 {
-  "versao": "3.0",
+  "versao": "4.0",
+  "data_revisao": "2026-12-01",
   "titulo": "Avaliação do software educacional Mini-C",
   "descricao": "Depois de experimentar o Mini-C, responda a seis perguntas rápidas (cerca de 3 minutos). A participação é voluntária e não afeta notas. Não informe nome, e-mail ou matrícula. Os resultados serão apresentados em conjunto no trabalho acadêmico. Você pode parar antes de enviar. A atividade presencial é vista pelo colega e pelo facilitador; as anotações não terão nomes. Como o formulário não identifica você, pode não ser possível localizar sua resposta depois do envio.",
   "consentimento": {
@@ -41,7 +42,7 @@
   "likert": [
     {
       "id": "L01",
-      "titulo": "L01 — Foi fácil usar o software."
+      "titulo": "L01 — Foi fácil entender como usar o software."
     },
     {
       "id": "L02",
@@ -49,7 +50,7 @@
     },
     {
       "id": "L03",
-      "titulo": "L03 — A tabela de símbolos ajudou a entender onde as variáveis foram declaradas."
+      "titulo": "L03 — As mensagens de erro foram fáceis de entender."
     }
   ],
   "escala": [
@@ -66,5 +67,6 @@
       "titulo": "A01 — O que você melhoraria no software? (opcional)",
       "ajuda": "Pode citar uma dificuldade. Não inclua nomes ou outros dados pessoais."
     }
-  ]
+  ],
+  "referencias": "Questionário próprio adaptado: L01 e L03 seguem os temas dos itens 13 e 21 do Quadro 3 de Veras et al. (2020), DOI 10.5753/ctrle.2020.11395. Tarefas e questões objetivas foram elaboradas para Mini-C, com planejamento fundamentado em Pontes et al. (2019), DOI 10.5753/cbie.wie.2019.744. L02 é um item próprio sobre o modo Sem cores."
 }

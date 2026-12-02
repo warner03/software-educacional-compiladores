@@ -25,7 +25,7 @@ Na continuação, p. 133: “communication, coordination and cooperation should 
 
 O artigo propõe componentes de groupware organizados segundo 3C e investiga a abordagem no redesenvolvimento do AulaNet. É uma fonte conceitual de análise/projeto da colaboração, **não uma validação de aprendizagem em duplas com Mini-C**, nem uma escala pronta para medir esse efeito.
 
-## Adaptação proposta ao protocolo v3
+## Adaptação proposta ao protocolo v4
 
 A versão atual usa três atividades curtas: localizar declaração/referência, interpretar erro semântico e identificar estados no modo Sem cores. As pessoas alternam quem opera e quem explica. A adaptação conserva as três dimensões sem adicionar perguntas ao formulário curto:
 

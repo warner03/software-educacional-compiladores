@@ -48,6 +48,8 @@ def ler_csv(caminho):
         for nome in leitor.fieldnames:
             id = identificar_coluna(nome)
             if id:
+                if id == 'L03' and 'tabela de simbolos' in normalizar(nome):
+                    raise ValueError('O CSV pertence a outra versão do instrumento (v3). Use o analisador correspondente; não misture as coletas.')
                 if id in colunas.values():
                     raise ValueError(f'Prefixo duplicado no cabeçalho: {id}.')
                 colunas[nome] = id
@@ -158,7 +160,7 @@ def resumir(linhas, modalidade):
 def analisar_linhas(linhas, origem='Respostas fornecidas; origem humana não verificada pelo programa'):
     elegiveis = [linha for linha in linhas if consentiu(linha)]
     resultado = {
-        'versao_instrumento': '3.0',
+        'versao_instrumento': '4.0',
         'origem': origem,
         'estado': 'com_respostas_elegiveis' if elegiveis else 'sem_respostas_elegiveis' if linhas else 'sem_respostas',
         'n_linhas_lidas': len(linhas), 'n_respostas_elegiveis': len(elegiveis),

@@ -1,6 +1,6 @@
 # Tarefa 5 — revisão após o Trabalho 5
 
-Versão de 26/11/2026, atualizada com análise semântica, tabela de símbolos e apoio ao daltonismo já implementados. **Texto, matriz e instrumento estão revisados; a exigência de resultados com colegas depende de aplicar o formulário.** Não existem respostas humanas nesta entrega.
+Revisão de 01/12/2026, atualizada com análise semântica, tabela de símbolos e apoio ao daltonismo já implementados. **Texto, matriz e instrumento estão revisados; a exigência de resultados com colegas depende de aplicar o formulário.** Não existem respostas humanas nesta entrega.
 
 ## Arquivos principais
 
@@ -9,8 +9,11 @@ Versão de 26/11/2026, atualizada com análise semântica, tabela de símbolos e
 - [Matriz: nove estudos e seu software, 17 critérios](matriz-atualizada.md) — [CSV](matriz-atualizada.csv) — [JSON](matriz-atualizada.json)
 - [Auditoria dos critérios novos de acessibilidade](auditoria-acessibilidade.md)
 - [Síntese dos dois artigos metodológicos](fontes-avaliacao.md)
-- [Protocolo curto v3](protocolo.md)
+- [Protocolo curto v4](protocolo.md)
 - [Formulário: seis perguntas](instrumentos/formulario-texto.md)
+- [Modelo publicado e origem de cada item](instrumentos/fundamentacao-questionario.md)
+- [Como criar o Google Forms](instrumentos/como-criar-formulario.md)
+- [Revisão de 01/12: modelo, itens e verificações](revisao-questionario-2026-12-01.md)
 - [Guia dos colegas](instrumentos/guia-para-colegas.md)
 - [Roteiro do facilitador](instrumentos/roteiro-aplicacao.md) — [gabarito separado](instrumentos/gabarito-facilitador.md)
 - [Resultados técnicos atuais](resultados/resumo-resultados.md) — [estado da coleta](resultados/estado-coleta.json)
@@ -33,7 +36,7 @@ A rodada do Trabalho 5 registrou 322 testes de backend, 55 de interface, 134 cen
 
 ## Formulário e coleta
 
-O instrumento v3 possui duas questões objetivas, três afirmações e uma sugestão opcional, além de aceite e modo de uso. **L02:** “No modo Sem cores, consegui identificar os resultados sem depender das cores.” Não coleta nome, e-mail, matrícula ou condição de saúde.
+O instrumento v4 possui duas questões objetivas, três afirmações e uma sugestão opcional, além de aceite e modo de uso. **L02:** “No modo Sem cores, consegui identificar os resultados sem depender das cores.” Não coleta nome, e-mail, matrícula ou condição de saúde.
 
 Nenhum Google Forms foi criado/publicado. Copie o texto para sua conta ou utilize o gerador opcional. Depois da coleta, exporte o CSV e use:
 
@@ -48,4 +51,4 @@ cd docs/etapa5/instrumentos
 python3 -m unittest -v test_analise_instrumento.py
 ```
 
-Não misture respostas dos instrumentos v2 e v3; os itens e gabaritos mudaram. Uma planilha vazia produz estatísticas nulas. Sem os dados reais, o artigo não declara a avaliação por pares concluída. A versão ampliada da disciplina também exige adaptação antes de uma eventual submissão ao SBSC.
+Não misture respostas dos instrumentos v2, v3 e v4; os itens e gabaritos mudaram. Uma planilha vazia produz estatísticas nulas. Sem os dados reais, o artigo não declara a avaliação por pares concluída. A versão ampliada da disciplina também exige adaptação antes de uma eventual submissão ao SBSC.

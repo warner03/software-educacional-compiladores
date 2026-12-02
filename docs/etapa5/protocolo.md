@@ -1,11 +1,10 @@
-# Protocolo de avaliação — versão 3.0
+# Protocolo de avaliação — versão 4.0
 
-Definido em 26/11/2026 após o Trabalho 5 e antes da coleta humana. Código `2b535d1`; seis perguntas de avaliação. A versão 2 está preservada em `historico/versao2/`.
-
+Revisão de 01/12/2026, antes da coleta confirmada pelo autor. Modelo e adaptações documentados em [fundamentação do questionário](instrumentos/fundamentacao-questionario.md). Código técnico permanece `2b535d1`. Versões 2 e 3 preservadas no histórico.
 
 ## 5.1. Participação e procedimento
 
-O protocolo versão 3.0 foi definido após o Trabalho 5 e antes de qualquer coleta humana informada. A versão anterior foi preservada no histórico; seus itens e gabaritos não serão misturados aos atuais. A amostra será de conveniência, entre colegas adultos cursando ou que já cursaram Compiladores. Pretende-se convidar de 4 a 6 duplas, se viável; será informado o número efetivo, sem tratar a meta como resultado.
+O protocolo versão 4.0 foi revisado em 01/12/2026 após a orientação do professor sobre modelos de questionários da literatura. O autor confirmou nessa data que ainda não aplicou o instrumento. A versão anterior foi preservada no histórico; seus itens e gabaritos não serão misturados aos atuais. A amostra será de conveniência, entre colegas adultos cursando ou que já cursaram Compiladores. Pretende-se convidar de 4 a 6 duplas, se viável; será informado o número efetivo, sem tratar a meta como resultado.
 
 Cada sessão utilizará a mesma versão do software, entradas e instruções, com cerca de 10–15 minutos de atividade e aproximadamente três minutos para o formulário. Em dupla, as pessoas alternam entre operar a interface e explicar o resultado. Um piloto individual poderá verificar o roteiro e será analisado separadamente.
 
@@ -27,12 +26,12 @@ As duas questões objetivas oferecem alternativas léxico, sintático, semântic
 |---|---|---|
 | Q01 | Em `int x = 1; total = x + 2;`, qual erro o software indicou? | Múltipla escolha |
 | Q02 | No modo Sem cores, em `int x = ;`, qual fase indicou o erro? | Múltipla escolha |
-| L01 | Foi fácil usar o software. | Concordância 1–5 ou N/A |
+| L01 | Foi fácil entender como usar o software. | Concordância 1–5 ou N/A |
 | L02 | No modo Sem cores, consegui identificar os resultados sem depender das cores. | Concordância 1–5 ou N/A |
-| L03 | A tabela de símbolos ajudou a entender onde as variáveis foram declaradas. | Concordância 1–5 ou N/A |
+| L03 | As mensagens de erro foram fáceis de entender. | Concordância 1–5 ou N/A |
 | A01 | O que você melhoraria no software? | Aberta, opcional |
 
-**L02 é a pergunta diretamente relacionada ao diferencial.** Ela mede percepção de identificação sem dependência de cores. Q02 e a observação de A3 verificam uma tarefa realizada nesse modo; L03 e A1 examinam o apoio dos símbolos. A combinação permite comparar relatos com ações, sem concluir que um acerto demonstra aprendizagem ou que respondentes em geral representam pessoas daltônicas.
+**L02 é a pergunta diretamente relacionada ao diferencial.** Ela mede percepção de identificação sem dependência de cores. Q02 e a observação de A3 verificam uma tarefa realizada nesse modo; L03 examina a clareza percebida das mensagens após A2/A3; a localização dos símbolos permanece observada em A1. A combinação permite comparar relatos com ações, sem concluir que um acerto demonstra aprendizagem ou que respondentes em geral representam pessoas daltônicas.
 
 O conteúdo completo está pronto para copiar no Google Forms. Há também um gerador opcional de rascunho, fechado para respostas até revisão. Ele não foi executado em conta Google nesta entrega: nenhum link de formulário foi criado, publicado ou enviado a colegas.
 

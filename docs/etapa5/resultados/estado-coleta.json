@@ -1,5 +1,5 @@
 {
-  "instrumento": "3.0",
+  "instrumento": "4.0",
   "codigo": "2b535d1cf5bc1f5e3149bcf6f4ff4f7c26c324be",
   "estado": "nao_aplicado",
   "avaliacao_humana_executada": false,
@@ -12,5 +12,6 @@
     "Aplicar o protocolo com colegas",
     "Incorporar respostas e observações reais ao artigo"
   ],
-  "observacao": "Zero registros significa coleta não realizada; não é uma medição de desempenho dos participantes."
+  "observacao": "Zero registros significa coleta não realizada; não é uma medição de desempenho dos participantes.",
+  "confirmacao_autor": "2026-12-01 — ainda não apliquei"
 }

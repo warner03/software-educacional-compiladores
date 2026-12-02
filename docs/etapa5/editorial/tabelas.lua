@@ -23,7 +23,8 @@ function Table(t)
     widths = {0.31,0.23,0.23,0.23}
   elseif n == 3 then
     widths = {0.30,0.40,0.30}
-    if first == 'Código' then widths = {0.09,0.68,0.23}
+    if first == 'Item' then widths = {0.08,0.54,0.38}
+    elseif first == 'Código' then widths = {0.09,0.68,0.23}
     elseif first == 'Caso' then widths = {0.09,0.48,0.43}
     elseif first == 'Verificação' then widths = {0.39,0.30,0.31} end
   elseif n == 2 then

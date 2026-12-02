@@ -1,6 +1,6 @@
 # Roteiro curto do facilitador
 
-Versão 3.0; código-base 2b535d1. Material dos colegas: guia-para-colegas.md e formulário. Guarde o gabarito e o artigo durante a atividade.
+Versão 4.0; código-base 2b535d1. Material dos colegas: guia-para-colegas.md e formulário. Guarde o gabarito e o artigo durante a atividade.
 
 1. Confirme com o professor as condições de participação e uso dos dados. Explique o objetivo e obtenha concordância antes das tarefas. Não avalie quem não aceitar. O formulário repete o aceite.
 2. Registre somente um código de sessão (S01, S02...), modo e versão. A sessão não identifica a pessoa no formulário. Não registre nome, matrícula, diagnóstico de visão, áudio ou vídeo.

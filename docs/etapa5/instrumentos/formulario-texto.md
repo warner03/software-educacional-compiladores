@@ -1,6 +1,6 @@
 # Formulário curto — Mini-C
 
-**Versão 3.0. Seis perguntas de avaliação, uma informação de modo e o aceite de participação. Ainda não aplicado.**
+**Versão 4.0 — revisão de 01/12/2026. Seis perguntas de avaliação, uma informação de modo e o aceite de participação. Ainda não aplicado.**
 
 ## Título
 
@@ -49,11 +49,11 @@ Para as três afirmações abaixo, use a mesma escala:
 - 5 — Concordo totalmente
 - N/A — Não usei ou não consigo avaliar
 
-L01 — Foi fácil usar o software.
+L01 — Foi fácil entender como usar o software.
 
 L02 — No modo Sem cores, consegui identificar os resultados sem depender das cores.
 
-L03 — A tabela de símbolos ajudou a entender onde as variáveis foram declaradas.
+L03 — As mensagens de erro foram fáceis de entender.
 
 A01 — O que você melhoraria no software? (opcional)
 
@@ -65,4 +65,10 @@ Use múltipla escolha nas perguntas fechadas; deixe somente A01 opcional. Não a
 
 Copie o conteúdo para um formulário em branco em https://forms.google.com. O arquivo criar_formulario.gs é uma alternativa opcional para gerar o formulário na sua conta pelo Apps Script; não foi executado no serviço Google. Nenhum link de formulário foi criado ou publicado nesta entrega.
 
-Preserve os códigos das perguntas ao exportar o CSV. Não misture respostas deste formulário com as da versão 2; os itens mudaram.
+Preserve os códigos e os títulos das perguntas ao exportar o CSV. Não misture respostas das versões 2, 3 e 4; alguns itens mudaram.
+
+## Modelo de referência
+
+Questionário próprio adaptado: L01 e L03 seguem os temas dos itens 13 e 21 do Quadro 3 de Veras et al. (2020), DOI 10.5753/ctrle.2020.11395. Tarefas e questões objetivas foram elaboradas para Mini-C, com planejamento fundamentado em Pontes et al. (2019), DOI 10.5753/cbie.wie.2019.744. L02 é um item próprio sobre o modo Sem cores.
+
+A adaptação mantém uma avaliação breve e exploratória; não recebe validação psicométrica por usar itens de um artigo. Frequências e medianas serão apresentadas por item. A fundamentação detalhada e as localizações estão em fundamentacao-questionario.md.

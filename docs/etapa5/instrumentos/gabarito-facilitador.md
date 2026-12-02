@@ -1,6 +1,6 @@
 # Gabarito — uso exclusivo do facilitador
 
-Não entregue aos colegas antes das tarefas. Instrumento v3.0; entradas/gabaritos mudaram em relação à versão 2.
+Não entregue aos colegas antes das tarefas. Instrumento v4.0; entradas/gabaritos mudaram em relação à versão 2.
 
 ## A1 — símbolos e fonte
 

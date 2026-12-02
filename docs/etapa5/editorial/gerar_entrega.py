@@ -40,6 +40,8 @@ def main():
     export(root / 'tarefa5.md', 'tarefa5_warner_atualizada.pdf')
     export(root / 'tarefa5.md', 'tarefa5_warner_editavel.docx', docx=True)
     export(root / 'instrumentos/formulario-para-copiar.md', 'formulario_avaliacao_simples.pdf')
+    export(root / 'instrumentos/fundamentacao-questionario.md', 'fundamentacao_questionario.pdf')
+    export(root / 'instrumentos/como-criar-formulario.md', 'COMO_CRIAR_NO_GOOGLE_FORMS.pdf')
     export(root / 'instrumentos/guia-para-colegas.md', 'guia_para_colegas.pdf', 'Guia de uso — avaliação Mini-C')
     export(root / 'COMECE-AQUI.md', 'COMECE_AQUI.pdf')
     if args.artigo_a:

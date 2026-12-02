@@ -8,7 +8,7 @@ fontsize: 11pt
 
 # O que já está pronto
 
-O artigo está atualizado com o Trabalho 5. Seu software aparece nas tabelas, agora com semântica, símbolos e dois critérios de acessibilidade. Os testes reais e as medidas de contraste estão descritos. Os dois artigos novos sobre avaliação continuam anexados à versão acadêmica com artigos.
+O artigo está atualizado com o Trabalho 5. O questionário v4 foi revisado em 01/12/2026 a partir dos itens 13 e 21 do Quadro 3 de Veras et al. (2020); a fundamentação por pergunta está em fundamentacao_questionario.pdf. Seu software aparece nas tabelas, agora com semântica, símbolos e dois critérios de acessibilidade. Os testes reais e as medidas de contraste estão descritos. Os dois artigos novos sobre avaliação continuam anexados à versão acadêmica com artigos.
 
 **O professor também exige aplicar o formulário e analisar as respostas. Como você ainda vai fazer isso, essa é a única parte empírica que falta.** Não inventamos resultados de colegas.
 

@@ -26,14 +26,16 @@ A) Léxica.  B) Sintática.  C) Semântica.  D) Não sei.
 
 **Para L01–L03:** 1 discordo totalmente; 2 discordo; 3 nem concordo nem discordo; 4 concordo; 5 concordo totalmente; **N/A — não usei ou não consigo avaliar**.
 
-L01 — Foi fácil usar o software.
+L01 — Foi fácil entender como usar o software.
 
 L02 — No modo Sem cores, consegui identificar os resultados sem depender das cores.
 
-L03 — A tabela de símbolos ajudou a entender onde as variáveis foram declaradas.
+L03 — As mensagens de erro foram fáceis de entender.
 
 A01 — O que você melhoraria no software? (opcional)
 
 Pode citar uma dificuldade. Não inclua dados pessoais.
 
-**Para criar no Forms:** perguntas fechadas obrigatórias; sugestão opcional. Sem coleta de e-mail, login obrigatório ou modo teste. Aceite em seção separada: Sim continua; Não encerra. Instrumento v3.0, ainda não aplicado; nenhum link foi criado nesta entrega.
+**Base:** Veras et al. (2020), seção 4.1, Quadro 3, itens 13 e 21; tarefas fundamentadas em Pontes et al. (2019), seção 2. L02 é um item próprio do projeto.
+
+**Para criar no Forms:** perguntas fechadas obrigatórias; sugestão opcional. Sem coleta de e-mail ou login obrigatório. Aceite separado: Sim continua; Não encerra. Instrumento v4.0, ainda não aplicado; nenhum link foi criado nesta entrega.

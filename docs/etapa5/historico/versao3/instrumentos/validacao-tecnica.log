@@ -1,0 +1,15 @@
+Instrumento v3.0 — testes locais somente com dados sintéticos, sem participantes.
+Analisador de denominadores/mediana, exclusões, privacidade e versão do CSV.
+
+test_ausencias_invalidos_e_modo_desconhecido (test_analise_instrumento.AnaliseV3.test_ausencias_invalidos_e_modo_desconhecido) ... ok
+test_csv_privacidade_e_rejeicao_de_versao_anterior (test_analise_instrumento.AnaliseV3.test_csv_privacidade_e_rejeicao_de_versao_anterior) ... ok
+test_denominadores_mediana_e_estratos (test_analise_instrumento.AnaliseV3.test_denominadores_mediana_e_estratos) ... ok
+test_sem_respostas_ou_sem_aceite_nao_produz_estatisticas (test_analise_instrumento.AnaliseV3.test_sem_respostas_ou_sem_aceite_nao_produz_estatisticas) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+
+Gerador Google Apps Script: sintaxe validada localmente com node --check; não executado no serviço Google.
+CSV de coleta: somente cabeçalho, zero registros e estatísticas nulas.

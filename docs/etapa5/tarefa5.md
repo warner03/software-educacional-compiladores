@@ -2,7 +2,7 @@
 title: 'Mini-C: exploração das fases de compilação com apoio ao daltonismo'
 subtitle: 'Tarefa 5 — estratégia de implementação e avaliação'
 author: 'Warner Pereira Cardoso Júnior'
-date: '26 de novembro de 2026'
+date: '1 de dezembro de 2026'
 lang: pt-BR
 papersize: a4
 geometry: margin=2.2cm
@@ -14,7 +14,7 @@ urlcolor: blue
 
 **Disciplina:** Compiladores  
 **Professor:** Bruno Rocha  
-**Versão:** atualizada após o Trabalho 5. Validação técnica concluída; avaliação com colegas ainda não aplicada.
+**Versão:** revisão do questionário em 01/12/2026, após o Trabalho 5. Validação técnica de 26/11 preservada; avaliação com colegas ainda não aplicada, conforme confirmação do autor.
 
 # Resumo
 
@@ -157,23 +157,23 @@ Adota-se desse artigo o alinhamento **objetivo → tarefa → resposta de refer�
 
 ## 4.2. Veras et al. (2020)
 
-Em **Desenvolvimento e Avaliação da Usabilidade em Aplicativo Desktop para o Ensino da Programação Orientada a Objetos**, os autores avaliam o JAvatar com 20 estudantes de Sistemas de Informação. Combinam perfil, itens Likert de design e aspectos pedagógicos, SUS e comentários, utilizando o retorno para revisar a interface. A descrição dos itens está na página interna 5 do PDF (p. 182 da faixa publicada); SUS nas páginas internas 6–7; sugestões e alterações nas páginas 7–8.
+Em **Desenvolvimento e Avaliação da Usabilidade em Aplicativo Desktop para o Ensino da Programação Orientada a Objetos**, os autores avaliam o JAvatar com 20 estudantes de Sistemas de Informação. Combinam perfil, itens Likert de design e aspectos pedagógicos, SUS e comentários, utilizando o retorno para revisar a interface. A seção 4.1 e o Quadro 2, na página interna 5 (p. 182), tratam dos itens pedagógicos; os itens de design do Quadro 3 aparecem na página interna 6 (p. 183). SUS é descrito nas páginas internas 6–7; comentários/sugestões, na seção 4.3 da página interna 7 (p. 184).
 
 Os autores relatam SUS médio 78,25 na página interna 9 (p. 186). O valor pertence ao JAvatar e não constitui resultado nem nota de aprovação do Mini-C. Percepções positivas de usabilidade também não são, por si, medida de aprendizagem.
 
-Adota-se a separação entre facilidade de interação, utilidade didática percebida e dificuldades/sugestões. Não são copiados itens de jogos, nem calculado SUS com questionário abreviado. O texto integral é o Anexo B. As referências completas e DOIs dos dois estudos constam ao fim deste artigo.
+Adota-se a separação entre facilidade de interação, utilidade didática percebida e dificuldades/sugestões. Não são transferidos itens sobre mecânicas de jogos, nem calculado SUS com questionário abreviado. O texto integral é o Anexo B. As referências completas e DOIs dos dois estudos constam ao fim deste artigo.
 
 ## 4.3. Método escolhido
 
 O método é uma **avaliação formativa por tarefas padronizadas**, combinando testes funcionais, observação breve e seis perguntas próprias. A padronização é fundamentada em Pontes et al.; a coleta de percepções e sugestões, em Veras et al. Os objetivos do projeto determinam perguntas específicas sobre erros, acessibilidade visual e símbolos, evitando um formulário genérico.
 
-O instrumento foi reduzido para duas questões objetivas, três afirmações em escala de concordância e uma questão aberta opcional. Esse formato atende ao pedido de simplicidade e mantém evidências de naturezas distintas. Não é SUS, avaliação heurística formal ou escala psicometricamente validada. Sem pré/pós-teste e grupo de comparação, não permite atribuir causalmente aprendizagem ou superioridade a qualquer modo visual.
+O instrumento foi reduzido para duas questões objetivas, três afirmações em escala de concordância e uma questão aberta opcional. L01 adapta a compreensão do funcionamento do item 13 do Quadro 3 de Veras et al. (2020); L03 adapta a clareza da linguagem dos erros do item 21 do mesmo quadro. A01 acompanha a coleta qualitativa da seção 4.3. Q01/Q02 são questões próprias alinhadas às tarefas segundo os princípios de planejamento de Pontes et al. (2019); L02 é elaboração própria sobre acessibilidade. A fundamentação complementar registra cada origem, localização e adaptação. A escala de cinco níveis acompanha o formato de resposta do modelo; a opção N/A é um acréscimo do instrumento próprio. Esse formato atende ao pedido de simplicidade e mantém evidências de naturezas distintas. Não é SUS, avaliação heurística formal ou escala psicometricamente validada. Sem pré/pós-teste e grupo de comparação, não permite atribuir causalmente aprendizagem ou superioridade a qualquer modo visual.
 
 # 5. Protocolo curto de avaliação com colegas
 
 ## 5.1. Participação e procedimento
 
-O protocolo versão 3.0 foi definido após o Trabalho 5 e antes de qualquer coleta humana informada. A versão anterior foi preservada no histórico; seus itens e gabaritos não serão misturados aos atuais. A amostra será de conveniência, entre colegas adultos cursando ou que já cursaram Compiladores. Pretende-se convidar de 4 a 6 duplas, se viável; será informado o número efetivo, sem tratar a meta como resultado.
+O protocolo versão 4.0 foi revisado em 01/12/2026 após a orientação do professor sobre modelos de questionários da literatura. O autor confirmou nessa data que ainda não aplicou o instrumento. A versão anterior foi preservada no histórico; seus itens e gabaritos não serão misturados aos atuais. A amostra será de conveniência, entre colegas adultos cursando ou que já cursaram Compiladores. Pretende-se convidar de 4 a 6 duplas, se viável; será informado o número efetivo, sem tratar a meta como resultado.
 
 Cada sessão utilizará a mesma versão do software, entradas e instruções, com cerca de 10–15 minutos de atividade e aproximadamente três minutos para o formulário. Em dupla, as pessoas alternam entre operar a interface e explicar o resultado. Um piloto individual poderá verificar o roteiro e será analisado separadamente.
 
@@ -195,12 +195,12 @@ As duas questões objetivas oferecem alternativas léxico, sintático, semântic
 |---|---|---|
 | Q01 | Em `int x = 1; total = x + 2;`, qual erro o software indicou? | Múltipla escolha |
 | Q02 | No modo Sem cores, em `int x = ;`, qual fase indicou o erro? | Múltipla escolha |
-| L01 | Foi fácil usar o software. | Concordância 1–5 ou N/A |
+| L01 | Foi fácil entender como usar o software. | Concordância 1–5 ou N/A |
 | L02 | No modo Sem cores, consegui identificar os resultados sem depender das cores. | Concordância 1–5 ou N/A |
-| L03 | A tabela de símbolos ajudou a entender onde as variáveis foram declaradas. | Concordância 1–5 ou N/A |
+| L03 | As mensagens de erro foram fáceis de entender. | Concordância 1–5 ou N/A |
 | A01 | O que você melhoraria no software? | Aberta, opcional |
 
-**L02 é a pergunta diretamente relacionada ao diferencial.** Ela mede percepção de identificação sem dependência de cores. Q02 e a observação de A3 verificam uma tarefa realizada nesse modo; L03 e A1 examinam o apoio dos símbolos. A combinação permite comparar relatos com ações, sem concluir que um acerto demonstra aprendizagem ou que respondentes em geral representam pessoas daltônicas.
+**L02 é a pergunta diretamente relacionada ao diferencial.** Ela mede percepção de identificação sem dependência de cores. Q02 e a observação de A3 verificam uma tarefa realizada nesse modo; L03 examina a clareza percebida das mensagens após A2/A3; a localização dos símbolos permanece observada em A1. A combinação permite comparar relatos com ações, sem concluir que um acerto demonstra aprendizagem ou que respondentes em geral representam pessoas daltônicas.
 
 O conteúdo completo está pronto para copiar no Google Forms. Há também um gerador opcional de rascunho, fechado para respostas até revisão. Ele não foi executado em conta Google nesta entrega: nenhum link de formulário foi criado, publicado ou enviado a colegas.
 

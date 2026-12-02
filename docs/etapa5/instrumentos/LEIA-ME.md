@@ -1,6 +1,6 @@
-# Instrumento curto — versão 3.0
+# Instrumento curto — versão 4.0
 
-Seis perguntas: Q01/Q02 objetivas, L01–L03 de percepção e A01 aberta opcional. C01 registra aceite e M01 indica uso em dupla/individual. A versão 2 anterior ao Trabalho 5 está em `../historico/versao2/instrumentos/`; os dois instrumentos não devem ser misturados.
+Seis perguntas: Q01/Q02 objetivas, L01–L03 de percepção e A01 aberta opcional. C01 registra aceite e M01 indica uso em dupla/individual. A versão 2 anterior ao Trabalho 5 está em `../historico/versao2/instrumentos/`; os instrumentos anteriores não devem ser misturados com o atual.
 
 Use [formulario-texto.md](formulario-texto.md) para criar manualmente um Google Forms. O [gerador opcional](criar_formulario.gs) pode ser executado pelo autor na própria conta em https://script.google.com: cole o código, execute `criarFormularioMiniCTarefa5` e confira o endereço de edição no registro. Ele cria rascunho fechado, sem liberar respostas. Esse código foi verificado localmente; não foi executado no serviço Google.
 
@@ -26,3 +26,5 @@ python3 -m unittest -v test_analise_instrumento.py
 ```
 
 Não há escore SUS, nota global ou prova de ganho de aprendizagem. Os comentários exigem leitura humana para agrupar temas e remover identificadores.
+
+Modelo de referência: Veras et al. (2020), Quadro 3, itens 13 e 21; Pontes et al. (2019) fundamentam as tarefas. [Origem de cada pergunta](fundamentacao-questionario.md). A versão 3 está preservada em ../historico/versao3/instrumentos/.
